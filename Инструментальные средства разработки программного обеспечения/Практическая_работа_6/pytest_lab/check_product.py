@@ -1,0 +1,11 @@
+from library import Book, Library
+lib = Library()
+lib.add_book(Book("Война и мир", "Толстой", 1869, 3))
+lib.add_book(Book("Преступление и наказание", "Достоевский", 1866, 2))
+lib.add_book(Book("Идиот", "Достоевский", 1869, 1))
+print("Библиотека пуста?", lib.is_empty())
+print("Всего копий:", lib.total_copies())
+print("Книги Достоевского:", lib.find_by_author("Достоевский"))
+print("Книги 1860–1870:", lib.find_by_year_range(1860, 1870))
+print("Удаляем 'Идиот':", lib.remove_book("Идиот"))
+print("Библиотека пуста после удаления?", lib.is_empty())
